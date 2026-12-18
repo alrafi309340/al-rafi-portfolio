@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://alrafi309340.github.io/al-rafi-portfolio/sitemap.xml
